@@ -1,0 +1,15 @@
+Algoritmo "semnome"
+Var
+// Seção de Declarações das variáveis 
+    numero: inteiro
+
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+     escreva("Digite um número ")
+     leia(numero)
+     se numero mod 2 = 0 então
+     escreva("Par")
+     senão
+     escreva("Impar")
+     fimse
+Fimalgoritmo

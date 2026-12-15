@@ -30,9 +30,7 @@ Exercicio de condicional para verificar se um numero e par ou impar (VisualG/Por
 
 ## Conteudo
 
-- `Par ou Impar.txt`
-
-(Conteudo pendente de importacao: arquivo estava apenas na nuvem no OneDrive no momento da organizacao.)
+- `Par ou ímpar.txt`
 
 ## Tecnologias
 
